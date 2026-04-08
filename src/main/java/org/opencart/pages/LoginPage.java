@@ -4,6 +4,7 @@ import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 
 //Page Object Model(POM) ==> Encapsulation
+//Page Object Model(POM) ==> Encapsulation
 public class LoginPage {
 	
 	 WebDriver driver;
